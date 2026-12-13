@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.jki",
+    "module": "common",
+    "version": "2.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "common-2.1.0.jar",
+          "url": "common-2.1.0.jar",
+          "size": 36955,
+          "sha512": "ae72b5f458d6cb6603ad927459990d0e675be831736a73efe248e41180b85cc17571612bf75cdf433be3151feb35f7680d90f6be529cb9923c2f2f7a72f5fdc6",
+          "sha256": "dd6434a5cbd5fe9abb74a70fe24e9f9adbbd719edb8922dad394ddddbceeeb0e",
+          "sha1": "fb59c1d24631e095f9d982494c8181c4ee537312",
+          "md5": "44dd996dbd0c604bc70ba9ee9d605345"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "common-2.1.0.jar",
+          "url": "common-2.1.0.jar",
+          "size": 36955,
+          "sha512": "ae72b5f458d6cb6603ad927459990d0e675be831736a73efe248e41180b85cc17571612bf75cdf433be3151feb35f7680d90f6be529cb9923c2f2f7a72f5fdc6",
+          "sha256": "dd6434a5cbd5fe9abb74a70fe24e9f9adbbd719edb8922dad394ddddbceeeb0e",
+          "sha1": "fb59c1d24631e095f9d982494c8181c4ee537312",
+          "md5": "44dd996dbd0c604bc70ba9ee9d605345"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "common-2.1.0-sources.jar",
+          "url": "common-2.1.0-sources.jar",
+          "size": 21708,
+          "sha512": "1f18bc78fe8c9d991fb55cd4e97c1612eec67de5cd32c9b4fc60fd98315051799c9e8ed177e512daf5c1da6fee156507c87d8255c39c4c7260393c6796a9aafa",
+          "sha256": "4e02457c260a34dbd79f1ea987e14dc36ae0067a76121d52d1def394f96cd63b",
+          "sha1": "8cf30493011f5e71dd4e6b55f4ecfb391b941ecc",
+          "md5": "c0c4d1526094dd1ad00c198abed05181"
+        }
+      ]
+    }
+  ]
+}
